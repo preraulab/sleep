@@ -103,7 +103,7 @@ if ~exist(file_name, 'file')
 end
 
 % ---------------- Read CSV ----------------
-raw_data = readcell(file_name, 'Delimiter', delimiter, 'NumHeaderLines', header_lines);
+raw_data = readcell(file_name, 'FileType', 'text', 'Delimiter', delimiter, 'NumHeaderLines', header_lines);
 
 num_cols = size(raw_data, 2);
 if num_cols == 1
